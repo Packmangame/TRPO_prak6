@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-08\\Documents\\Romanov\\WPF_prak67\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEB68FD7-C91D-47BB-BB20-89551CFB3B73}|WPF_prak67\\WPF_prak67.csproj|c:\\users\\st310-08\\documents\\romanov\\wpf_prak67\\wpf_prak67\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DEB68FD7-C91D-47BB-BB20-89551CFB3B73}|WPF_prak67\\WPF_prak67.csproj|solutionrelative:wpf_prak67\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Documents\\Romanov\\WPF_prak67\\WPF_prak67\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF_prak67\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Documents\\Romanov\\WPF_prak67\\WPF_prak67\\MainWindow.xaml",
+              "RelativeToolTip": "WPF_prak67\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-06T09:21:22.691Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
